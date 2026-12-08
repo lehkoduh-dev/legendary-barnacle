@@ -479,3 +479,5 @@ html.spin-m-on .hero .trio .b3{translate:calc(var(--p,0)*-40px) calc(var(--p,0)*
 .art-fig{margin:2.2em 0}.art-fig img{width:100%;height:auto;display:block;border-radius:var(--radius)}
 .art-fig figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
 .article-cover{margin:0;max-height:560px;overflow:hidden}.article-cover img{width:100%;height:min(56vw,560px);object-fit:cover;object-position:50% 40%;display:block}
+
+.ig-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:inherit;text-decoration:none;font-weight:500}.ig-link:hover{opacity:.75}.ig-ico{flex:none}.kv .ig-link{margin-top:0}
